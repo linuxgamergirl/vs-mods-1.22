@@ -60,7 +60,7 @@ A collection of mod builds that load on Vintage Story **1.22.x** (checked agains
 | [Stone Quarry Standalone Repack](https://mods.vintagestory.at/stonequarystandalonerepack) | fipil | 3.6.3 | 1.22.3 | MIT | [source](https://github.com/fipil/StoneQuarry) |
 | [Tabletop Games](https://mods.vintagestory.at/tabletopgames) | DanaCraluminum | 4.0.1 | 1.22.7 | MIT | [source](https://github.com/Craluminum-Mods/TabletopGames) |
 | [VS Roofing Mod](https://mods.vintagestory.at/vsroofing) | tui_smuggler | 2.1.2 | 1.22.7 | not stated | - |
-| [Player Grave](https://github.com/Marzz2006/PlayerGrave) (rebuilt) | Marzz2006 / DArkHekRoMaNT | 1.0.1 | 1.22.0 | see repo LICENSE | [source](https://github.com/Marzz2006/PlayerGrave) |
+| [Player Grave](https://github.com/Marzz2006/PlayerGrave) (rebuilt) | Marzz2006 / DArkHekRoMaNT | 1.0.1 | 1.22.0 | MIT | [source](https://github.com/Marzz2006/PlayerGrave) |
 | [Stone Quarry](https://github.com/DArkHekRoMaNT/StoneQuarry) (converted) | DArkHekRoMaNT | 3.5.2 | 1.22.0 | MIT | [source](https://github.com/DArkHekRoMaNT/StoneQuarry) |
 
 ## Replaced mods
