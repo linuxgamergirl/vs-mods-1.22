@@ -60,6 +60,8 @@ A collection of mod builds that load on Vintage Story **1.22.x** (checked agains
 | [Stone Quarry Standalone Repack](https://mods.vintagestory.at/stonequarystandalonerepack) | fipil | 3.6.3 | 1.22.3 | MIT | [source](https://github.com/fipil/StoneQuarry) |
 | [Tabletop Games](https://mods.vintagestory.at/tabletopgames) | DanaCraluminum | 4.0.1 | 1.22.7 | MIT | [source](https://github.com/Craluminum-Mods/TabletopGames) |
 | [VS Roofing Mod](https://mods.vintagestory.at/vsroofing) | tui_smuggler | 2.1.2 | 1.22.7 | not stated | - |
+| [Player Grave](https://github.com/Marzz2006/PlayerGrave) (rebuilt) | Marzz2006 / DArkHekRoMaNT | 1.0.1 | 1.22.0 | see repo LICENSE | [source](https://github.com/Marzz2006/PlayerGrave) |
+| [Stone Quarry](https://github.com/DArkHekRoMaNT/StoneQuarry) (converted) | DArkHekRoMaNT | 3.5.2 | 1.22.0 | MIT | [source](https://github.com/DArkHekRoMaNT/StoneQuarry) |
 
 ## Replaced mods
 
@@ -67,8 +69,10 @@ These had no 1.22 build, so a maintained 1.22 fork is included instead:
 
 - `commonlib` (old, pre-1.22) is replaced by `commonlibforked`
 - `playercorpse` (old, pre-1.22) is replaced by `playercorpseforked`
-- `playergrave` (old, pre-1.22) is replaced by `playercorpseforked`
-- `stonequarry` (old, pre-1.22) is replaced by `stonequarystandalonerepack`
+
+## Converted by me
+
+Stone Quarry and Player Grave had no 1.22 release, so they were rebuilt against 1.22.7 (see `mods/stonequarry/CONVERSION.md` and `mods/playergrave/CONVERSION.md`). They compile and their assets were checked, but I have not run them in a live game, so treat them as untested.
 
 ## Notes
 
