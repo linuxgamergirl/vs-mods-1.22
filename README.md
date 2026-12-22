@@ -1,5 +1,7 @@
 # Vintage Story mods for 1.22.x
 
+**[Download everything as one zip](https://github.com/linuxgamergirl/vs-mods-1.22/releases/latest)**, then unzip it into your game's `Mods` folder.
+
 A collection of mod builds that load on Vintage Story **1.22.x** (checked against each mod's published game-version tags on the official mod database, December 2026). Each folder under `mods/` holds the mod's zip exactly as the author published it. Nothing was repackaged or modified.
 
 ## Mods
