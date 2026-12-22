@@ -1,0 +1,59 @@
+name: Update mods
+
+on:
+  schedule:
+    - cron: "17 5 * * 1" # every Monday 05:17 UTC
+  workflow_dispatch:
+    inputs:
+      force_bundle:
+        description: "Rebuild and re-upload the one-zip bundle even if no mod changed"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-mods
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check for new mod releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FORCE: ${{ inputs.force_bundle }}
+        run: |
+          if [ "$FORCE" = "true" ]; then python3 scripts/update_mods.py --force-bundle; else python3 scripts/update_mods.py; fi
+
+      - name: Commit changes
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "Update mods: $(cat dist/summary.txt 2>/dev/null || echo refresh)"
+            git push
+          else
+            echo "Nothing to commit"
+          fi
+
+      - name: Publish bundle to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f dist/changes.md ]; then
+            gh release upload v1.22-bundle dist/vs-mods-1.22-all.zip --clobber
+            gh release edit v1.22-bundle --notes-file dist/changes.md
+          else
+            echo "No changes, release left as is"
+          fi
