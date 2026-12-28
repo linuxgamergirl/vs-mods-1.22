@@ -17,7 +17,7 @@ This repo updates itself weekly: a GitHub Actions workflow checks each mod's pag
 | [Armory Fork](https://mods.vintagestory.at/show/mod/48378) | Alodh | 1.11.4 | 1.22.7 | unknown | [source](https://github.com/Alodh1/ArmoryFork) |
 | [Attribute Rendering Library](https://mods.vintagestory.at/show/mod/26831) | DanaCraluminum | 3.2.0 | 1.22.7 | MIT | [source](https://github.com/Craluminum-Mods/AttributeRenderingLibrary) |
 | [Butchering](https://mods.vintagestory.at/show/mod/7966) | CaptainOats | 1.14.3 | 1.22.7 | not stated | - |
-| [Carry On](https://mods.vintagestory.at/show/mod/4405) | NerdScurvy | 2.0.0-rc.2 | 1.22.7 | Unlicense | [source](https://github.com/NerdScurvy/CarryOn) |
+| [Carry On](https://mods.vintagestory.at/show/mod/4405) | NerdScurvy | 2.0.0 | 1.22.8 | Unlicense | [source](https://github.com/NerdScurvy/CarryOn) |
 | [Cats](https://mods.vintagestory.at/show/mod/1622) | Gerste | 5.0.2 | 1.22.6 | MIT | [source](https://github.com/G3rste/cats) |
 | [Cigarettes](https://mods.vintagestory.at/show/mod/74314) | Benata | 0.9.1 | 1.22.7 | not stated | - |
 | [Combat Overhaul Fork](https://mods.vintagestory.at/show/mod/48376) | Alodh | 0.18.10 | 1.22.7 | not stated | - |

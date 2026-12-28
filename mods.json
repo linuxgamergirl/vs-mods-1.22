@@ -130,10 +130,10 @@
    "source_raw": "https://github.com/NerdScurvy/CarryOn?organization=NerdScurvy",
    "source": "https://github.com/NerdScurvy/CarryOn",
    "license": "Unlicense",
-   "version": "2.0.0-rc.2",
-   "file": "CarryOn-1.22.0_v2.0.0-rc.2.zip",
-   "fileid": 150634,
-   "tag": "1.22.7",
+   "version": "2.0.0",
+   "file": "CarryOn-1.22.0_v2.0.0.zip",
+   "fileid": 154991,
+   "tag": "1.22.8",
    "bundle": true
   },
   {
